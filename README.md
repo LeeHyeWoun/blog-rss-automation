@@ -594,3 +594,9 @@
 
 - [광진/건대 이자카야 [하츠엔] 숯불꼬치5종+탄탄나베set 식사 후기! "예상보다 너무 푸짐하고 많았어요."](https://m.blog.naver.com/silro812/224486369506?fromRss=true&trackingCode=rss)
 
+
+
+# 카테고리: 절약생활
+
+- [[당근마켓-깎았당] 써브웨이 3,000원 현장결제 할인 "가산디지털단지점에서 써브웨이 클럽 콤보 4,900원"](https://m.blog.naver.com/silro812/224488262234?fromRss=true&trackingCode=rss)
+
