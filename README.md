@@ -600,3 +600,9 @@
 
 - [[당근마켓-깎았당] 써브웨이 3,000원 현장결제 할인 "가산디지털단지점에서 써브웨이 클럽 콤보 4,900원"](https://m.blog.naver.com/silro812/224488262234?fromRss=true&trackingCode=rss)
 
+
+
+# 카테고리: 스타일링
+
+- [강동/강일동 미용실 [에이바헤어 강일2지구점] 시현 디자이너님이 담당해주신 머리숱부자의 레이어드컷+C컬펌 도전기!](https://m.blog.naver.com/silro812/224489115542?fromRss=true&trackingCode=rss)
+
