@@ -333,3 +333,9 @@
 
 - [하남맛집 [하남냉삼집 창우동본점] 점심특선 제육볶음과 계란찜, 냉면까지 혼밥 야무지게 먹고 온 후기](https://m.blog.naver.com/silro812/224492618335?fromRss=true&trackingCode=rss)
 
+
+
+# 카테고리: 성동/성수 맛집
+
+- [성동/성수 파스타 맛집 [로그 성수] 좋은 날 와인 한잔하기 좋은 식당, 연말 데이트/서울숲모임에 추천드려요!](https://m.blog.naver.com/silro812/224495093337?fromRss=true&trackingCode=rss)
+
