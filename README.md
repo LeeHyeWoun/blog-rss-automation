@@ -339,3 +339,9 @@
 
 - [성동/성수 파스타 맛집 [로그 성수] 좋은 날 와인 한잔하기 좋은 식당, 연말 데이트/서울숲모임에 추천드려요!](https://m.blog.naver.com/silro812/224495093337?fromRss=true&trackingCode=rss)
 
+
+
+# 카테고리: 강동/천호 맛집
+
+- [천호역맛집 [청담동순도리 천호역점] 퇴근 후 저녁 '궁중 순두부 육개장'과 '즉석 수제 고추튀김' 혼밥 후기](https://m.blog.naver.com/silro812/224497273703?fromRss=true&trackingCode=rss)
+
