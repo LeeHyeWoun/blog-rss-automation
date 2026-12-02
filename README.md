@@ -345,3 +345,9 @@
 
 - [천호역맛집 [청담동순도리 천호역점] 퇴근 후 저녁 '궁중 순두부 육개장'과 '즉석 수제 고추튀김' 혼밥 후기](https://m.blog.naver.com/silro812/224497273703?fromRss=true&trackingCode=rss)
 
+
+
+# 카테고리: 건강관리
+
+- [강남/선릉역마사지 [바디리본 마사지 선릉본점] 선릉역 3분거리에 위치한 마사지 가게! 30분 코스도 있어서 시간날 때 종종 방문할 것 같아요!](https://m.blog.naver.com/silro812/224500838860?fromRss=true&trackingCode=rss)
+
