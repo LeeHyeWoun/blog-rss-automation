@@ -361,3 +361,9 @@
 
 - [동작/신대방 이자카야 [마코 신대방삼거리역점] 퇴근 후 모둠꼬치와 테라 생맥주 한잔!](https://m.blog.naver.com/silro812/224502269432?fromRss=true&trackingCode=rss)
 
+
+
+# 카테고리: 광진/건대 맛집
+
+- [광진/군자동 파스타 [요리하는원숭이] 일상 속 가성비 파스타 맛집! '새우 로제 치즈 파스타'와 '고르곤졸라 또띠아 피자'를 먹고 왔어요.](https://m.blog.naver.com/silro812/224504461474?fromRss=true&trackingCode=rss)
+
