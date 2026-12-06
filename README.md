@@ -367,3 +367,7 @@
 
 - [광진/군자동 파스타 [요리하는원숭이] 일상 속 가성비 파스타 맛집! '새우 로제 치즈 파스타'와 '고르곤졸라 또띠아 피자'를 먹고 왔어요.](https://m.blog.naver.com/silro812/224504461474?fromRss=true&trackingCode=rss)
 
+
+
+- [강동/암사역카페 [피크플래버] 비 오는 주말 오후에 방문한 케이크 맛집, 딸기 생크림 케이크와 카페라떼 한잔! 생크림 맛이 특별하고 맛있었어요.](https://m.blog.naver.com/silro812/224505327439?fromRss=true&trackingCode=rss)
+
