@@ -371,3 +371,7 @@
 
 - [강동/암사역카페 [피크플래버] 비 오는 주말 오후에 방문한 케이크 맛집, 딸기 생크림 케이크와 카페라떼 한잔! 생크림 맛이 특별하고 맛있었어요.](https://m.blog.naver.com/silro812/224505327439?fromRss=true&trackingCode=rss)
 
+
+
+- [광진/어린이대공원맛집 [안심도삭면] 가성비 좋은 1인세트(우육도삭면+미니꿔바로우+탄산음료)와 마라샹궈 순한맛을 먹고 왔습니다.](https://m.blog.naver.com/silro812/224506093717?fromRss=true&trackingCode=rss)
+
