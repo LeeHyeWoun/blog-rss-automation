@@ -375,3 +375,9 @@
 
 - [광진/어린이대공원맛집 [안심도삭면] 가성비 좋은 1인세트(우육도삭면+미니꿔바로우+탄산음료)와 마라샹궈 순한맛을 먹고 왔습니다.](https://m.blog.naver.com/silro812/224506093717?fromRss=true&trackingCode=rss)
 
+
+
+- [광진/건대 이자카야 [하루 건대점] '혼술사시미'와 '추천꼬치6종' 그리고 '시나몬하이볼' 한 잔!](https://m.blog.naver.com/silro812/224508440078?fromRss=true&trackingCode=rss)
+
+- [강동구청 맛집 [만리향 정통중국요리] 1인셋트로 생등심탕수육과 짬뽕을 먹고 왔어요. 1인셋트의 양이 어마어마하네요.](https://m.blog.naver.com/silro812/224507487608?fromRss=true&trackingCode=rss)
+
