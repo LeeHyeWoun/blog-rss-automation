@@ -381,3 +381,9 @@
 
 - [강동구청 맛집 [만리향 정통중국요리] 1인셋트로 생등심탕수육과 짬뽕을 먹고 왔어요. 1인셋트의 양이 어마어마하네요.](https://m.blog.naver.com/silro812/224507487608?fromRss=true&trackingCode=rss)
 
+
+
+- [하남/미사역 드립커피 [홍스커피랩] '콜롬비아 아나야 게이샤' 커피에 '바질 닭가슴살 샌드위치'를 곁들여 먹으며 여유로운 오후를 보냈어요.](https://m.blog.naver.com/silro812/224509448752?fromRss=true&trackingCode=rss)
+
+- [업체와 소통하다 지쳐버린 블로그 체험단, 패널티까지 각오했는데 다행히 업체 사유로 취소했습니다](https://m.blog.naver.com/silro812/224509431742?fromRss=true&trackingCode=rss)
+
