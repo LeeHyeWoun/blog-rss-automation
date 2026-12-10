@@ -387,3 +387,9 @@
 
 - [업체와 소통하다 지쳐버린 블로그 체험단, 패널티까지 각오했는데 다행히 업체 사유로 취소했습니다](https://m.blog.naver.com/silro812/224509431742?fromRss=true&trackingCode=rss)
 
+
+
+- [[당근마켓-깎았당] 왓더버거 3,000원 현장결제 할인 "점심으로 7,700원짜리 시그니처버거가 4,700원에 주문 가능!"](https://m.blog.naver.com/silro812/224511047018?fromRss=true&trackingCode=rss)
+
+- [광진/건대이자카야 [토리광] 혼술세트인 추천꼬치5종과 하이볼에 대삼치구이까지! 건대입구역 근처 수제닭꼬치전문점](https://m.blog.naver.com/silro812/224510836851?fromRss=true&trackingCode=rss)
+
