@@ -407,3 +407,9 @@
 
 - [송파/문정동 안경점 [옵시크 안경원] 다양한 브랜드의 안경과 썬글라스로 가득한 안경원 방문 후기 +전문장비도 있어요.](https://m.blog.naver.com/silro812/224514585712?fromRss=true&trackingCode=rss)
 
+
+
+# 카테고리: 용산/이태원
+
+- [용산/해방촌 와인바 [올드빅] 버섯 라구 파스타 (Mushroom Ragusa pasta)와 화이트 와인 한잔으로 주말을 마무리했어요.](https://m.blog.naver.com/silro812/224514794358?fromRss=true&trackingCode=rss)
+
