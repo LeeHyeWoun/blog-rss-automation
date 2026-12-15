@@ -413,3 +413,8 @@
 
 - [용산/해방촌 와인바 [올드빅] 버섯 라구 파스타 (Mushroom Ragusa pasta)와 화이트 와인 한잔으로 주말을 마무리했어요.](https://m.blog.naver.com/silro812/224514794358?fromRss=true&trackingCode=rss)
 
+
+
+- [성동/성수 이자카야 술집 [오우칸] '광어 세비체'와 '오늘의 덴뿌라'로 혼밥하고 왔습니다. 음식 퀄리티가 굉장히 좋아 추천드려요.](https://m.blog.naver.com/silro812/224517641292?fromRss=true&trackingCode=rss)
+- [성동/성수동 일식당 [오야 성수] 갈릭폭탄스테키동과 오야 하이볼 한잔으로 혼밥했어요! 아늑하니 혼자 방문하기에도 좋네요.](https://m.blog.naver.com/silro812/224516201622?fromRss=true&trackingCode=rss)
+
