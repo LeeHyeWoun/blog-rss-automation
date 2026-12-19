@@ -432,3 +432,9 @@
 
 - [용산/서울역라멘 [마츠도 서울역점] 미소라멘과 카라미소라멘 그리고 새우물만두와 공깃밥, 든든하고 평소 알던 라멘과는 다른 특별함이 느껴졌어요.](https://m.blog.naver.com/silro812/224520254857?fromRss=true&trackingCode=rss)
 
+
+
+# 카테고리: 중구/명동 맛집
+
+- [중구/시청역 직장인 혼밥 [왕건카레 시티스퀘어 시청점] 태조왕건세트가 끝판왕이라고? 그럴리가 풀(Full)토핑 가보자고.](https://m.blog.naver.com/silro812/224522012599?fromRss=true&trackingCode=rss)
+
