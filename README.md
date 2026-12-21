@@ -438,3 +438,11 @@
 
 - [중구/시청역 직장인 혼밥 [왕건카레 시티스퀘어 시청점] 태조왕건세트가 끝판왕이라고? 그럴리가 풀(Full)토핑 가보자고.](https://m.blog.naver.com/silro812/224522012599?fromRss=true&trackingCode=rss)
 
+
+
+- [하남미사 밥집 맛집 [마장동정순댓국 & 전골] 머릿고기수육과 토종순대, 찰순대 그리고 사골육수까지! 안주가 이렇게 따뜻하고 든든하다니 가성비가 좋습니다.](https://m.blog.naver.com/silro812/224524481931?fromRss=true&trackingCode=rss)
+
+# 카테고리: 서초/반포 맛집
+
+- [서초/방배역 술집 [버팔로스팟] '수비드 핫소이윙'과 '버팔로윙 갈릭파마산'으로 반반 주문했어요. 수비드 핫소이윙이 부드럽고 질리지 않는 매콤함에 특히 추천드려요!](https://m.blog.naver.com/silro812/224524393981?fromRss=true&trackingCode=rss)
+
