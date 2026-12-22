@@ -446,3 +446,7 @@
 
 - [서초/방배역 술집 [버팔로스팟] '수비드 핫소이윙'과 '버팔로윙 갈릭파마산'으로 반반 주문했어요. 수비드 핫소이윙이 부드럽고 질리지 않는 매콤함에 특히 추천드려요!](https://m.blog.naver.com/silro812/224524393981?fromRss=true&trackingCode=rss)
 
+
+
+- [광진/건대입구역 술집 [화계장터 건대본점] 산더미LA갈비와 잭애플하이볼 그리고 파인샤벳까지! 모임하기 좋은 건대 술집입니다.](https://m.blog.naver.com/silro812/224525501821?fromRss=true&trackingCode=rss)
+
