@@ -450,3 +450,9 @@
 
 - [광진/건대입구역 술집 [화계장터 건대본점] 산더미LA갈비와 잭애플하이볼 그리고 파인샤벳까지! 모임하기 좋은 건대 술집입니다.](https://m.blog.naver.com/silro812/224525501821?fromRss=true&trackingCode=rss)
 
+
+
+- [12월 23일 시력교정수술합니다!](https://m.blog.naver.com/silro812/224527604901?fromRss=true&trackingCode=rss)
+
+- [용산/이천역 술집 [이천라운지] '미도리샤워'에 '라구 치즈 그라탕' 그리고 '이베리코 소시지&감자튀김' 맛있는 술과 푸짐한 식사로 즐거운 저녁을 보냈어요.](https://m.blog.naver.com/silro812/224527096918?fromRss=true&trackingCode=rss)
+
