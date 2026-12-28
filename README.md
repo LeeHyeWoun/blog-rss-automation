@@ -474,3 +474,11 @@
 
 - [미사역 고구마/옥수수 맛집  [하늘농원강원도옥수수] 항아리 군고구마와 가마솥 찐옥수수를 판매하는 매장, 겨울 간식으로 강력 추천 /가격/위치/연락처 안내](https://m.blog.naver.com/silro812/224531586785?fromRss=true&trackingCode=rss)
 
+
+
+# 카테고리: 문화·체험
+
+- [영등포보컬학원 [MtoH 실용음악학원 영등포점]에서 현역 프로 선생님께 받은 1:1 원데이 클래스 수업 후기, 노래 하나만이라도 제대로 불러보고 싶어서 방문했어요.](https://m.blog.naver.com/silro812/224533094094?fromRss=true&trackingCode=rss)
+
+- [용산/해방촌 카페 [웰니스카페 사유] '밤 몽블랑 라떼'와 '사유 시그니처 크로플&아이스크림'을 먹고 왔습니다. 개인 작업하기에도 좋고 온돌마루가 있어 편하게 쉬기에도 좋아요.](https://m.blog.naver.com/silro812/224533006305?fromRss=true&trackingCode=rss)
+
