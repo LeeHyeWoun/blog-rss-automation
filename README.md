@@ -506,3 +506,9 @@
 
 - [강남/신논현역젤라또 [팔레트젤라또] 이런 맛의  아이스크림은 처음이야! 그런데 한국적이어서 친숙해! 이탈리아 로컬처럼 재료 본연의 맛에 집중한 맛있는 젤라또 가게](https://m.blog.naver.com/silro812/224538675528?fromRss=true&trackingCode=rss)
 
+
+
+- [성동/왕십리역 카페 [루플레] 제철과일 딸기 수플레와 크림브륄레를 먹었는데 여기 디저트 잘하는 집이네요! 조용하니 분위기도 좋고 종종 찾을 것 같습니다.](https://m.blog.naver.com/silro812/224540267625?fromRss=true&trackingCode=rss)
+
+- [고양/일산마사지 [김동준 수기 마사지 센터 일산점] 수기 관리 체험하고 회원 등록 결제까지 이어진 후기입니다. 20년 경력이 확실히 느껴지는 전문적인 손길이에요.](https://m.blog.naver.com/silro812/224539871782?fromRss=true&trackingCode=rss)
+
